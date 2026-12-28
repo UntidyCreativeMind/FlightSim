@@ -2,29 +2,30 @@
 
 # ✈️ Flight Sim
 
-**Learn to fly, thread a fighter through Hells Canyon, pluck a climber off a ridge, haul freight with a hover ship, and explore the lower 48 states.**
+**Learn to fly, thread a fighter through Hells Canyon, pluck a climber off a ridge, race a hover craft over the mountains, and visit the Statue of Liberty, the Golden Gate and 35 more landmarks.**
 
-![Flying over the Grand Canyon](images/grand-canyon.jpg)
+![Flying to the Golden Gate Bridge](images/golden-gate.jpg)
 
 ### [⬇️ Download the game for Windows](https://github.com/UntidyCreativeMind/FlightSim/releases/latest)
 
-Pick **FlightSim-1.2.0-Setup.exe** (741 MB) and ignore the other files.
+Pick **FlightSim-1.3.0-Setup.exe** (753 MB) and ignore the other files.
 
 </div>
 
 > [!NOTE]
-> **New in 1.2:** four aircraft, among them a helicopter and a hover freighter, and nine challenges. [See what is new](#new-in-12).
+> **New in 1.3:** 37 famous landmarks, three science-fiction craft and two challenges. [See what is new](#new-in-13).
 >
-> **Playing 1.1?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.2 installer once, with the same folder. Your map, settings and scores stay.
+> **Playing 1.1 or 1.2?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.3 installer once, with the same folder. Your map, settings and scores stay.
 
 ## Contents
 
-- [New in 1.2](#new-in-12)
+- [New in 1.3](#new-in-13)
 - [Install](#install)
 - [Updates](#updates)
 - [Your first flight](#your-first-flight)
 - [Aircraft](#aircraft)
 - [What you can do](#what-you-can-do)
+- [Landmarks](#landmarks)
 - [The map of the USA](#the-map-of-the-usa)
 - [Reading the display](#reading-the-display)
 - [Terrain scan, highway and colours](#terrain-scan-highway-and-colours)
@@ -35,18 +36,17 @@ Pick **FlightSim-1.2.0-Setup.exe** (741 MB) and ignore the other files.
 - [Settings and performance](#settings-and-performance)
 - [Problems and questions](#problems-and-questions)
 
-## New in 1.2
+## New in 1.3
 
-![The Magpie on its lift jets](images/magpie.jpg)
+![The Statue of Liberty](images/liberty.jpg)
 
-- **Marmot 210**, a bush plane that lands where there is no runway
-- **Jitterbug 300**, an aerobatic plane with smoke
-- **Bumblebee 4**, a light helicopter
-- **Magpie**, a freighter that hovers on its engine pods, then swings them back and flies off like a jet
-- **A display for each of them**, from rolling counters on painted metal to a hologram
-- **Easy hovering:** slow down, let go of everything, and it stops and holds its height. [How to hover](#how-to-hover)
-- **Nine challenges:** a mountain rescue, a mail run, an air race, an air show and more
-- **Landing decks** on mountain tops and in valleys around Boise
+- **37 landmarks**, from the Statue of Liberty and the Golden Gate Bridge to Mount Rushmore and the Las Vegas Strip, lit up at night. [Landmarks](#landmarks)
+- **Manta**, a fast courier shaped like a ray
+- **Rhino**, an armoured dropship on four engines that swivel
+- **Reaver**, a twin-hull raider with forward-swept wings
+- **A hologram for each of them**, and lights, flames and a voice of their own. They replace the Magpie
+- **Two challenges:** Race to Stanley, and Canyon after dark
+- **No more shaking** of the camera while you are parked
 
 ## Install
 
@@ -88,7 +88,7 @@ New here? Press **Start the first lesson** in the main menu. It takes about five
 6. Press **T** and let the autopilot fly while you look around with the right mouse button.
 
 > [!TIP]
-> When the lesson is done, try **Landing school** next. The helicopter and the Magpie have lessons of their own: **First hover** and **Hover, fly, hover**.
+> When the lesson is done, try **Landing school** next. The helicopter and the Rhino have lessons of their own: **First hover** and **Hover, fly, hover**.
 
 ## Aircraft
 
@@ -121,15 +121,30 @@ New here? Press **Start the first lesson** in the main menu. It takes about five
 </tr>
 <tr>
 <td><img src="images/heli.jpg" alt="Bumblebee 4"></td>
-<td><img src="images/magpie-deck.jpg" alt="Magpie"></td>
-</tr>
-<tr>
-<td><b>Bumblebee 4</b><br>A light helicopter. Goes straight up, stops in mid-air and lands on anything flat.</td>
-<td><b>Magpie</b><br>A hover freighter, older than it looks and faster than it should be. Its engine pods swing between hovering and flying.</td>
-</tr>
-<tr>
 <td><img src="images/cockpit-heli.jpg" alt="Helicopter cockpit"></td>
-<td><img src="images/cockpit-magpie.jpg" alt="Magpie cockpit"></td>
+</tr>
+<tr>
+<td colspan="2"><b>Bumblebee 4</b><br>A light helicopter. Goes straight up, stops in mid-air and lands on anything flat.</td>
+</tr>
+</table>
+
+Three craft from science fiction. They take off straight up, then fly like a jet:
+
+<table>
+<tr>
+<td width="33%"><img src="images/manta.jpg" alt="Manta"></td>
+<td width="33%"><img src="images/rhino.jpg" alt="Rhino"></td>
+<td width="33%"><img src="images/reaver.jpg" alt="Reaver"></td>
+</tr>
+<tr>
+<td><b>Manta</b><br>A fast courier. Two fans in its wings lift it off, then shutters close over them and it is gone.</td>
+<td><b>Rhino</b><br>An armoured dropship. It hovers on four big engines, then swings them back.</td>
+<td><b>Reaver</b><br>A twin-hull raider with reheat. The quickest of them all.</td>
+</tr>
+<tr>
+<td><img src="images/cockpit-manta.jpg" alt="Manta cockpit"></td>
+<td><img src="images/cockpit-rhino.jpg" alt="Rhino cockpit"></td>
+<td><img src="images/cockpit-reaver.jpg" alt="Reaver cockpit"></td>
 </tr>
 </table>
 
@@ -143,7 +158,9 @@ Speeds to remember, in knots:
 | Wraith VX | 142 | 380 | 148 | 260 | 290 | 780 |
 | Halcyon 180 | 138 | 280 | 140 | 210 | 270 | 340 |
 | Bumblebee 4 | straight up | 112 | hovers | no flaps | skids | 148 |
-| Magpie | straight up | 310 | hovers | pods down below 330 | 250 | 480 |
+| Manta | straight up | 400 | hovers | hover below 330 | 280 | 720 |
+| Rhino | straight up | 300 | hovers | hover below 330 | 250 | 460 |
+| Reaver | straight up | 420 | hovers | hover below 330 | 290 | 800 |
 
 ## What you can do
 
@@ -168,8 +185,10 @@ Speeds to remember, in knots:
 | Lake Cascade race | Jitterbug 300 | Seventeen gates just above the water |
 | First hover | Bumblebee 4 | The lesson: up, stop, turn, and down on a deck |
 | Ridge rescue | Bumblebee 4 | Fetch an injured climber from a ridge at 10,500 feet |
-| Hover, fly, hover | Magpie | The lesson: swing the engine pods, there and back |
-| Odd jobs | Magpie | Skis for a mountain lodge, then dynamite for a gold town |
+| Hover, fly, hover | Rhino | The lesson: swing the engines, there and back |
+| Odd jobs | Rhino | Skis for a mountain lodge, then dynamite for a gold town |
+| Race to Stanley | Manta | Blood for a mountain clinic, seventy miles away |
+| Canyon after dark | Reaver | Hells Canyon at midnight. The gates glow, the walls do not |
 
 ![Hells Canyon run](images/canyon.jpg)
 
@@ -185,11 +204,11 @@ Choose an aircraft, airport, runway, weather, time of day, wind and fuel. Click 
 
 ![Explore](images/explore.jpg)
 
-One click puts you in the air at 24 sights, from the Grand Canyon and Yosemite to New York and Niagara Falls. This needs the [map of the USA](#the-map-of-the-usa).
+One click puts you in the air at 35 places: 17 flights to landmarks, and 18 landscapes from the Grand Canyon to Niagara Falls. This needs the [map of the USA](#the-map-of-the-usa).
 
 <table>
 <tr>
-<td><img src="images/new-york.jpg" alt="New York"></td>
+<td><img src="images/grand-canyon.jpg" alt="Grand Canyon"></td>
 <td><img src="images/monument-valley.jpg" alt="Monument Valley"></td>
 </tr>
 <tr>
@@ -197,6 +216,32 @@ One click puts you in the air at 24 sights, from the Grand Canyon and Yosemite t
 <td><img src="images/above-clouds.jpg" alt="Above the clouds"></td>
 </tr>
 </table>
+
+## Landmarks
+
+37 famous sights stand at their true places and in their true size.
+
+<table>
+<tr>
+<td width="50%"><img src="images/rushmore.jpg" alt="Mount Rushmore"></td>
+<td width="50%"><img src="images/hoover-dam.jpg" alt="Hoover Dam"></td>
+</tr>
+<tr>
+<td><img src="images/devils-tower.jpg" alt="Devils Tower"></td>
+<td><img src="images/skyway.jpg" alt="Sunshine Skyway"></td>
+</tr>
+<tr>
+<td><img src="images/golden-gate-night.jpg" alt="The Golden Gate Bridge at night"></td>
+<td><img src="images/liberty-night.jpg" alt="The Statue of Liberty at night"></td>
+</tr>
+</table>
+
+- **Get there** from the **Explore** page, or look for the purple diamonds on the map (`M`).
+- **Find them all.** Fly close to one and its name appears. The Explore page counts how many you have found.
+- **Fly under the bridges** and through the Gateway Arch. There is room, but they are solid.
+- **Come back at night,** when the floodlights are on.
+
+They need the [map of the USA](#the-map-of-the-usa).
 
 ## The map of the USA
 
@@ -333,7 +378,7 @@ Every key can be changed under **Controls** in the main menu.
 
 ![The Bumblebee over a landing deck](images/hover.jpg)
 
-This works in the Bumblebee and the Magpie:
+This works in the Bumblebee, the Manta, the Rhino and the Reaver:
 
 1. Hold `Shift` to rise and `Ctrl` to sink. Let go, and it holds its height.
 2. `W` moves ahead, `S` slows down and moves back, `A` and `D` move sideways or lean into a turn. When it is slow and you let go, it stops and waits. Above about 25 knots it keeps its speed, so hold `S` to slow down. With Super simple assistance it always stops.
@@ -341,9 +386,9 @@ This works in the Bumblebee and the Magpie:
 4. The line and the ring below you show where you would touch down. The round scope at the lower right shows which way you drift, and the **H** is the landing deck.
 5. Over the deck, stop, then hold `Ctrl` and set it down gently.
 
-**The Magpie also flies like a plane.** Rise to about 650 feet, press `V` to swing the engine pods back, and it speeds up until the wings carry it. About two miles before you arrive, press `F` to swing them down again, and it slows down to a hover.
+**The Manta, the Rhino and the Reaver also fly like a plane.** Rise to about 650 feet, press `V` to change to flying, and the craft speeds up until the wings carry it. About two miles before you arrive, press `F` to change back, and it slows down to a hover.
 
-**Automatic landing** (`Y`) sets both down on a deck, or on flat ground nearby.
+**Automatic landing** (`Y`) sets all four down on a deck, or on flat ground nearby.
 
 ## Assistance levels
 
