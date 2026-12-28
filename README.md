@@ -140,6 +140,8 @@ The 300 × 300 km around Boise, Idaho come with the game. To fly anywhere in the
 | Ground only | about 2.6 GB | Fly everywhere, but the ground is blurred from close by |
 | Ground and aerial photos | about 17 GB | The full picture |
 
+![Downloading the map](images/usa-map.jpg)
+
 You can keep playing while it downloads, and pause and continue at any time. New areas open up without a restart. You can start with the ground and add the photos later. An SSD is recommended.
 
 ## Reading the display
