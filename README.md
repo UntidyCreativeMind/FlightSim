@@ -2,24 +2,24 @@
 
 # ✈️ Flight Sim
 
-**Learn to fly, thread a fighter through Hells Canyon, land an airliner at night, and explore the lower 48 states.**
+**Learn to fly, thread a fighter through Hells Canyon, pluck a climber off a ridge, haul freight with a hover ship, and explore the lower 48 states.**
 
 ![Flying over the Grand Canyon](images/grand-canyon.jpg)
 
 ### [⬇️ Download the game for Windows](https://github.com/UntidyCreativeMind/FlightSim/releases/latest)
 
-Pick **FlightSim-1.1.0-Setup.exe** (736 MB) and ignore the other files.
+Pick **FlightSim-1.2.0-Setup.exe** (741 MB) and ignore the other files.
 
 </div>
 
 > [!NOTE]
-> **New in 1.1:** a display of its own for every aircraft, a highway in the sky, a terrain scan, display colours, new speed and weather effects, and an update button. [See what is new](#new-in-11).
+> **New in 1.2:** four aircraft, among them a helicopter and a hover freighter, and nine challenges. [See what is new](#new-in-12).
 >
-> **Playing 1.0?** Run the 1.1 installer once, with the same folder. Your map, settings and scores stay. After that, the game updates itself.
+> **Playing 1.1?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.2 installer once, with the same folder. Your map, settings and scores stay.
 
 ## Contents
 
-- [New in 1.1](#new-in-11)
+- [New in 1.2](#new-in-12)
 - [Install](#install)
 - [Updates](#updates)
 - [Your first flight](#your-first-flight)
@@ -30,24 +30,23 @@ Pick **FlightSim-1.1.0-Setup.exe** (736 MB) and ignore the other files.
 - [Terrain scan, highway and colours](#terrain-scan-highway-and-colours)
 - [Controls](#controls)
 - [How to land](#how-to-land)
+- [How to hover](#how-to-hover)
 - [Assistance levels](#assistance-levels)
 - [Settings and performance](#settings-and-performance)
 - [Problems and questions](#problems-and-questions)
 
-## New in 1.1
+## New in 1.2
 
-![The terrain scan at night](images/terrain-scan.jpg)
+![The Magpie on its lift jets](images/magpie.jpg)
 
-- **A display for every aircraft:** round dials in the trainer, green light on the glass in the fighter, glass panels in the airliner
-- **Helmet view:** in the fighter's cockpit, look to the side and the most important numbers follow your eyes
-- **Terrain scan:** press `N` and a glowing grid shows the ground, even at night and through cloud
-- **Highway in the sky:** with Super simple assistance, glowing frames lead you to the runway or through the canyon
-- **Colours and a minimal display:** press `K` and `J`
-- **A display that reacts:** it starts up, trembles at high g, has faults when the aircraft is damaged, and its edges turn red on PULL UP
-- **Effects:** vapour in hard turns, a shock cone near the speed of sound, heat shimmer behind the jets, and rain on the windshield
-- **Update button:** later versions arrive without the installer
-
-Do you prefer the old look? Everything can be switched off under **Settings → Display**.
+- **Marmot 210**, a bush plane that lands where there is no runway
+- **Jitterbug 300**, an aerobatic plane with smoke
+- **Bumblebee 4**, a light helicopter
+- **Magpie**, a freighter that hovers on its engine pods, then swings them back and flies off like a jet
+- **A display for each of them**, from rolling counters on painted metal to a hologram
+- **Easy hovering:** slow down, let go of everything, and it stops and holds its height. [How to hover](#how-to-hover)
+- **Nine challenges:** a mountain rescue, a mail run, an air race, an air show and more
+- **Landing decks** on mountain tops and in valleys around Boise
 
 ## Install
 
@@ -73,7 +72,7 @@ When there is a newer version, **Update available** appears in the main menu. Pr
 - You can keep playing during the download. When it is ready, press **Restart to update**, and the game finishes the update and starts again.
 - Your map, settings and scores stay.
 
-The game looks for updates when it starts. To turn that off, or to look at once, open **Settings → Gameplay**. Version 1.0 has no update button, so run the 1.1 installer once.
+The game looks for updates when it starts. To turn that off, or to look at once, open **Settings → Gameplay**. Version 1.0 has no update button, so run the newest installer once.
 
 ## Your first flight
 
@@ -89,7 +88,7 @@ New here? Press **Start the first lesson** in the main menu. It takes about five
 6. Press **T** and let the autopilot fly while you look around with the right mouse button.
 
 > [!TIP]
-> When the lesson is done, try **Landing school** next.
+> When the lesson is done, try **Landing school** next. The helicopter and the Magpie have lessons of their own: **First hover** and **Hover, fly, hover**.
 
 ## Aircraft
 
@@ -111,16 +110,40 @@ New here? Press **Start the first lesson** in the main menu. It takes about five
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%"><img src="images/bush.jpg" alt="Marmot 210"></td>
+<td width="50%"><img src="images/aerobat.jpg" alt="Jitterbug 300"></td>
+</tr>
+<tr>
+<td><b>Marmot 210</b><br>A bush plane with big tyres, big flaps and a big engine. Lands on grass and dirt, and leaves again in a few hundred feet.</td>
+<td><b>Jitterbug 300</b><br>Tiny, light and far too powerful. Flies upside down as happily as the right way up. Press <code>O</code> for smoke.</td>
+</tr>
+<tr>
+<td><img src="images/heli.jpg" alt="Bumblebee 4"></td>
+<td><img src="images/magpie-deck.jpg" alt="Magpie"></td>
+</tr>
+<tr>
+<td><b>Bumblebee 4</b><br>A light helicopter. Goes straight up, stops in mid-air and lands on anything flat.</td>
+<td><b>Magpie</b><br>A hover freighter, older than it looks and faster than it should be. Its engine pods swing between hovering and flying.</td>
+</tr>
+<tr>
+<td><img src="images/cockpit-heli.jpg" alt="Helicopter cockpit"></td>
+<td><img src="images/cockpit-magpie.jpg" alt="Magpie cockpit"></td>
+</tr>
+</table>
+
 Speeds to remember, in knots:
 
-| | Finch 160 | Wraith VX | Halcyon 180 |
-| --- | ---: | ---: | ---: |
-| Lift off | 55 | 142 | 138 |
-| Cruise | 98 | 380 | 280 |
-| Final approach | 61 | 148 | 140 |
-| Flaps out below | 100 | 260 | 210 |
-| Gear out below | fixed gear | 290 | 270 |
-| Never faster than | 160 | 780 | 340 |
+| | Lift off | Cruise | Final approach | Flaps out below | Gear out below | Never faster than |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Finch 160 | 55 | 98 | 61 | 100 | fixed gear | 160 |
+| Marmot 210 | 46 | 108 | 54 | 95 | fixed gear | 158 |
+| Jitterbug 300 | 65 | 155 | 78 | no flaps | fixed gear | 220 |
+| Wraith VX | 142 | 380 | 148 | 260 | 290 | 780 |
+| Halcyon 180 | 138 | 280 | 140 | 210 | 270 | 340 |
+| Bumblebee 4 | straight up | 112 | hovers | no flaps | skids | 148 |
+| Magpie | straight up | 310 | hovers | pods down below 330 | 250 | 480 |
 
 ## What you can do
 
@@ -138,6 +161,15 @@ Speeds to remember, in knots:
 | Rocket climb | Wraith VX | From standstill to 30,000 feet against the clock |
 | Crosswind arrival | Halcyon 180 | A full airliner and 20 knots from the side |
 | Night, low cloud | Halcyon 180 | Follow the guidance until the lights appear |
+| Short and rough | Marmot 210 | A dirt strip in the forest. Stop in as little room as you can |
+| Mail run | Marmot 210 | Over the ridge, from one short strip to another |
+| Upside down | Jitterbug 300 | The lesson: your first roll and your first loop |
+| Show time | Jitterbug 300 | Three minutes of aerobatics for the crowd. New figures count, repeats do not |
+| Lake Cascade race | Jitterbug 300 | Seventeen gates just above the water |
+| First hover | Bumblebee 4 | The lesson: up, stop, turn, and down on a deck |
+| Ridge rescue | Bumblebee 4 | Fetch an injured climber from a ridge at 10,500 feet |
+| Hover, fly, hover | Magpie | The lesson: swing the engine pods, there and back |
+| Odd jobs | Magpie | Skis for a mountain lodge, then dynamite for a gold town |
 
 ![Hells Canyon run](images/canyon.jpg)
 
@@ -200,7 +232,7 @@ Every aircraft has a display of its own, but they all show the same things. This
 | **11** | Artificial horizon: how far the aircraft is banked, and whether the nose is up or down |
 | **12** | Climb or descent |
 
-The jets show speed on a scale at the left and altitude on a scale at the right.
+The fighter and the airliner show speed on a scale at the left and altitude on a scale at the right.
 
 Warnings such as **STALL** and **PULL UP** appear in the middle. For a stall, lower the nose and add power. For PULL UP, climb at once.
 
@@ -257,6 +289,7 @@ Every key can be changed under **Controls** in the main menu.
 | Look around | Right mouse button and drag | Right stick |
 | Map | `M` | View |
 | Terrain scan | `N` | |
+| Smoke, Jitterbug only | `O` | |
 | Pause | `Esc` or `P` | Menu |
 
 <details>
@@ -295,6 +328,22 @@ Every key can be changed under **Controls** in the main menu.
 5. Hold `Space` to brake. `B` opens the spoilers of the jets, and holding `R` reverses the thrust of the airliner.
 
 **Rather watch?** Press `Y`, and the aircraft lands by itself. You must be in the air a few miles from the end of a paved runway, with a working engine.
+
+## How to hover
+
+![The Bumblebee over a landing deck](images/hover.jpg)
+
+This works in the Bumblebee and the Magpie:
+
+1. Hold `Shift` to rise and `Ctrl` to sink. Let go, and it holds its height.
+2. `W` moves ahead, `S` slows down and moves back, `A` and `D` move sideways or lean into a turn. When it is slow and you let go, it stops and waits. Above about 25 knots it keeps its speed, so hold `S` to slow down. With Super simple assistance it always stops.
+3. `Q` and `E` turn it on the spot.
+4. The line and the ring below you show where you would touch down. The round scope at the lower right shows which way you drift, and the **H** is the landing deck.
+5. Over the deck, stop, then hold `Ctrl` and set it down gently.
+
+**The Magpie also flies like a plane.** Rise to about 650 feet, press `V` to swing the engine pods back, and it speeds up until the wings carry it. About two miles before you arrive, press `F` to swing them down again, and it slows down to a hover.
+
+**Automatic landing** (`Y`) sets both down on a deck, or on flat ground nearby.
 
 ## Assistance levels
 
