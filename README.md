@@ -8,23 +8,46 @@
 
 ### [⬇️ Download the game for Windows](https://github.com/UntidyCreativeMind/FlightSim/releases/latest)
 
-Pick **FlightSim-1.0.0-Setup.exe** (736 MB) and ignore the "Source code" files.
+Pick **FlightSim-1.1.0-Setup.exe** (736 MB) and ignore the other files.
 
 </div>
 
+> [!NOTE]
+> **New in 1.1:** a display of its own for every aircraft, a highway in the sky, a terrain scan, display colours, new speed and weather effects, and an update button. [See what is new](#new-in-11).
+>
+> **Playing 1.0?** Run the 1.1 installer once, with the same folder. Your map, settings and scores stay. After that, the game updates itself.
+
 ## Contents
 
+- [New in 1.1](#new-in-11)
 - [Install](#install)
+- [Updates](#updates)
 - [Your first flight](#your-first-flight)
 - [Aircraft](#aircraft)
 - [What you can do](#what-you-can-do)
 - [The map of the USA](#the-map-of-the-usa)
 - [Reading the display](#reading-the-display)
+- [Terrain scan, highway and colours](#terrain-scan-highway-and-colours)
 - [Controls](#controls)
 - [How to land](#how-to-land)
 - [Assistance levels](#assistance-levels)
 - [Settings and performance](#settings-and-performance)
 - [Problems and questions](#problems-and-questions)
+
+## New in 1.1
+
+![The terrain scan at night](images/terrain-scan.jpg)
+
+- **A display for every aircraft:** round dials in the trainer, green light on the glass in the fighter, glass panels in the airliner
+- **Helmet view:** in the fighter's cockpit, look to the side and the most important numbers follow your eyes
+- **Terrain scan:** press `N` and a glowing grid shows the ground, even at night and through cloud
+- **Highway in the sky:** with Super simple assistance, glowing frames lead you to the runway or through the canyon
+- **Colours and a minimal display:** press `K` and `J`
+- **A display that reacts:** it starts up, trembles at high g, has faults when the aircraft is damaged, and its edges turn red on PULL UP
+- **Effects:** vapour in hard turns, a shock cone near the speed of sound, heat shimmer behind the jets, and rain on the windshield
+- **Update button:** later versions arrive without the installer
+
+Do you prefer the old look? Everything can be switched off under **Settings → Display**.
 
 ## Install
 
@@ -39,6 +62,18 @@ Pick **FlightSim-1.0.0-Setup.exe** (736 MB) and ignore the "Source code" files.
 | Graphics card | DirectX 11 or 12. A separate graphics card is recommended |
 | Disk space | About 1.2 GB for the game, and up to 27 GB more for the optional map of the USA |
 | Controller | Not needed. Keyboard, gamepad and joystick all work |
+
+## Updates
+
+When there is a newer version, **Update available** appears in the main menu. Press it, read what is new and choose **Update now**.
+
+![The update page, with an example version](images/update.jpg)
+
+- Only what has changed is downloaded, not the whole game.
+- You can keep playing during the download. When it is ready, press **Restart to update**, and the game finishes the update and starts again.
+- Your map, settings and scores stay.
+
+The game looks for updates when it starts. To turn that off, or to look at once, open **Settings → Gameplay**. Version 1.0 has no update button, so run the 1.1 installer once.
 
 ## Your first flight
 
@@ -146,26 +181,60 @@ You can keep playing while it downloads, and pause and continue at any time. New
 
 ## Reading the display
 
+Every aircraft has a display of its own, but they all show the same things. This is the trainer:
+
 ![The display with numbers](images/display.jpg)
 
 | | |
 | --- | --- |
 | **1** | What to do next |
-| **2** | Heading |
+| **2** | Heading. The compass at the lower right shows it too |
 | **3** | What the autopilot is doing |
-| **4** | Airspeed. Stay out of the red: too slow and the aircraft stalls |
-| **5** | Altitude above sea level, with climb or descent beside it |
+| **4** | Airspeed. Slower than the green and white arcs the aircraft stalls, and at the red line it is too fast |
+| **5** | Altitude above sea level |
 | **6** | Height above the ground |
 | **7** | Your target: a runway or the next gate, and how far away it is |
-| **8** | Runway guidance. Fly towards the pink diamonds: this one shows left and right, the one beside the altitude shows up and down |
+| **8** | Runway guidance. Fly towards the pink diamonds: this one shows left and right, the one at the right of the screen shows up and down |
 | **9** | Power, flaps, landing gear, brakes and fuel |
 | **10** | Terrain radar. Amber and red ground is near your height or above it |
+| **11** | Artificial horizon: how far the aircraft is banked, and whether the nose is up or down |
+| **12** | Climb or descent |
+
+The jets show speed on a scale at the left and altitude on a scale at the right.
 
 Warnings such as **STALL** and **PULL UP** appear in the middle. For a stall, lower the nose and add power. For PULL UP, climb at once.
 
 Press **M** for the map and **H** to hide the display.
 
 ![The map in flight](images/map.jpg)
+
+## Terrain scan, highway and colours
+
+**Terrain scan.** Press `N` to spread a glowing grid over the ground, coloured by height. It also shows the ground at night and through cloud. Press `N` again to switch it off.
+
+![The terrain scan by day](images/terrain-scan-day.jpg)
+
+**Highway in the sky.** Fly through the glowing frames and you arrive at the runway, or at the next gate. It appears only with [Super simple](#assistance-levels) assistance.
+
+![The highway in the sky at night](images/highway.jpg)
+
+**Colours and a minimal display.** Press `K` for green, amber, ice blue or night red, and `J` for a display with only the most important numbers.
+
+<table>
+<tr>
+<td width="33%"><img src="images/colour-amber.jpg" alt="Amber display"></td>
+<td width="33%"><img src="images/colour-red.jpg" alt="Night red display"></td>
+<td width="33%"><img src="images/display-minimal.jpg" alt="Minimal display"></td>
+</tr>
+</table>
+
+**Look around in the fighter.** In its cockpit, hold the right mouse button and look to the side. Speed, altitude and g stay in front of your eyes, and an arrow points back to the nose.
+
+![The helmet view](images/helmet.jpg)
+
+**Close to the speed of sound,** a cone of vapour forms around the fighter.
+
+![The shock cone](images/shock-cone.jpg)
 
 ## Controls
 
@@ -187,6 +256,7 @@ Every key can be changed under **Controls** in the main menu.
 | Next camera | `C` | Right stick click |
 | Look around | Right mouse button and drag | Right stick |
 | Map | `M` | View |
+| Terrain scan | `N` | |
 | Pause | `Esc` or `P` | Menu |
 
 <details>
@@ -202,6 +272,8 @@ Every key can be changed under **Controls** in the main menu.
 | Trim nose up / down | `Page Up` / `Page Down` |
 | Faster time, with the autopilot on | `Tab` |
 | Lights | `L` |
+| Full or minimal display | `J` |
+| Display colour | `K` |
 | Hide the display | `H` |
 | Restart the flight | `Home` |
 | Save a picture to Pictures\Flight Sim | `F12` |
@@ -228,7 +300,7 @@ Every key can be changed under **Controls** in the main menu.
 
 | Level | What it does |
 | --- | --- |
-| **Super simple** | Point it where you want to go. Speed, flaps, gear and the last moment of the landing are handled for you |
+| **Super simple** | Point it where you want to go. Speed, flaps, gear and the last moment of the landing are handled for you, and the [highway in the sky](#terrain-scan-highway-and-colours) shows the way |
 | **Moderate** | Holds its attitude and stops you from stalling. You manage power, flaps and gear |
 | **Hard** | Direct controls with a light yaw damper. It can stall and spin |
 | **Full manual** | Nothing between you and the aircraft |
@@ -245,8 +317,11 @@ The game chooses its graphics detail from your graphics card the first time it r
 1. Turn off **Volumetric clouds**, usually the largest single cost.
 2. Lower **Render resolution**.
 3. Lower **Overall quality**.
+4. Under **Settings → Display**, switch off **Vapour, shock cone and heat shimmer** and choose the **Minimal** display.
 
-**Settings** also has sound, handling, camera and gameplay options, including metric units, unlimited fuel, no aircraft damage and larger text.
+![The Display page](images/settings-display.jpg)
+
+The **Display** page has a switch for each display and effect, and the size of the text. **Settings** also has sound, handling, camera and gameplay options, including metric units, unlimited fuel and no aircraft damage.
 
 ## Problems and questions
 
@@ -261,6 +336,13 @@ Update your graphics driver first. The log file is `%USERPROFILE%\AppData\LocalL
 <summary><b>The installer says it is incomplete</b></summary>
 
 The download was cut off. Download it again.
+
+</details>
+
+<details>
+<summary><b>The update does not work</b></summary>
+
+Choose **Settings → Gameplay → Look for updates now** to try again. If it still fails, download the newest installer and run it with the same folder. Your map, settings and scores stay.
 
 </details>
 
