@@ -2,29 +2,32 @@
 
 # ✈️ Flight Sim
 
-**Learn to fly, thread a fighter through Hells Canyon, pluck a climber off a ridge, race a hover craft over the mountains, and visit the Statue of Liberty, the Golden Gate and 35 more landmarks.**
+**Learn to fly, thread a fighter through Hells Canyon, pluck a climber off a ridge, fight off a swarm of drones, fly under the Golden Gate Bridge, and watch it all again in slow motion.**
 
 ![Flying to the Golden Gate Bridge](images/golden-gate.jpg)
 
 ### [⬇️ Download the game for Windows](https://github.com/UntidyCreativeMind/FlightSim/releases/latest)
 
-Pick **FlightSim-1.3.0-Setup.exe** (753 MB) and ignore the other files.
+Pick **FlightSim-1.4.0-Setup.exe** (757 MB) and ignore the other files.
 
 </div>
 
 > [!NOTE]
-> **New in 1.3:** 37 famous landmarks, three science-fiction craft and two challenges. [See what is new](#new-in-13).
+> **New in 1.4:** a world full of traffic, arcade stunts and dogfights, instant replay and photo mode. [See what is new](#new-in-14).
 >
-> **Playing 1.1 or 1.2?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.3 installer once, with the same folder. Your map, settings and scores stay.
+> **Playing 1.1 or newer?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.4 installer once, with the same folder. Your map, settings and scores stay.
 
 ## Contents
 
-- [New in 1.3](#new-in-13)
+- [New in 1.4](#new-in-14)
 - [Install](#install)
 - [Updates](#updates)
 - [Your first flight](#your-first-flight)
 - [Aircraft](#aircraft)
 - [What you can do](#what-you-can-do)
+- [Arcade](#arcade)
+- [Replay and photo mode](#replay-and-photo-mode)
+- [Traffic and surprises](#traffic-and-surprises)
 - [Landmarks](#landmarks)
 - [The map of the USA](#the-map-of-the-usa)
 - [Reading the display](#reading-the-display)
@@ -36,17 +39,15 @@ Pick **FlightSim-1.3.0-Setup.exe** (753 MB) and ignore the other files.
 - [Settings and performance](#settings-and-performance)
 - [Problems and questions](#problems-and-questions)
 
-## New in 1.3
+## New in 1.4
 
-![The Statue of Liberty](images/liberty.jpg)
+![A dogfight in the Reaver](images/dogfight.jpg)
 
-- **37 landmarks**, from the Statue of Liberty and the Golden Gate Bridge to Mount Rushmore and the Las Vegas Strip, lit up at night. [Landmarks](#landmarks)
-- **Manta**, a fast courier shaped like a ray
-- **Rhino**, an armoured dropship on four engines that swivel
-- **Reaver**, a twin-hull raider with forward-swept wings
-- **A hologram for each of them**, and lights, flames and a voice of their own. They replace the Magpie
-- **Two challenges:** Race to Stanley, and Canyon after dark
-- **No more shaking** of the camera while you are parked
+- **A living world:** airliners with contrails, small planes and helicopters, real highways and railways with cars and trains on them, and boats. [Traffic and surprises](#traffic-and-surprises)
+- **Surprises:** hot air balloons, a display team that keeps a place for you, wildfires, and something odd over Nevada at night
+- **Arcade:** stunts at the landmarks, a drone hunt, and dogfights with the lasers of the Reaver. [Arcade](#arcade)
+- **Instant replay** of the last 90 seconds with a director and slow motion: press `I`. [Replay](#replay-and-photo-mode)
+- **Photo mode** with a free camera, background blur and any time of day: press `U`
 
 ## Install
 
@@ -139,7 +140,7 @@ Three craft from science fiction. They take off straight up, then fly like a jet
 <tr>
 <td><b>Manta</b><br>A fast courier. Two fans in its wings lift it off, then shutters close over them and it is gone.</td>
 <td><b>Rhino</b><br>An armoured dropship. It hovers on four big engines, then swings them back.</td>
-<td><b>Reaver</b><br>A twin-hull raider with reheat. The quickest of them all.</td>
+<td><b>Reaver</b><br>A twin-hull raider with reheat and lasers. The quickest of them all.</td>
 </tr>
 <tr>
 <td><img src="images/cockpit-manta.jpg" alt="Manta cockpit"></td>
@@ -216,6 +217,81 @@ One click puts you in the air at 35 places: 17 flights to landmarks, and 18 land
 <td><img src="images/above-clouds.jpg" alt="Above the clouds"></td>
 </tr>
 </table>
+
+## Arcade
+
+Quick flights for points, on the **Arcade** page of the main menu.
+
+![The Arcade page](images/arcade.jpg)
+
+### Landmark stunts
+
+![On the way to the Golden Gate Bridge](images/stunts.jpg)
+
+Three minutes in San Francisco, New York, St. Louis or Las Vegas. Fly under bridges, through the arch and close past the sights, stay low, and add loops and rolls.
+
+- Every new trick within 12 seconds makes your chain longer, and **the chain multiplies all of its points**, up to eight times.
+- Do nothing for 12 seconds, and the points are safe in the bank. **Crash, and the chain is lost.**
+- Use any aircraft you like. The stunts need the [map of the USA](#the-map-of-the-usa).
+
+### Drone hunt and dogfights
+
+<table>
+<tr>
+<td width="50%"><img src="images/drones.jpg" alt="Drone hunt"></td>
+<td width="50%"><img src="images/neon.jpg" alt="Neon dogfight over Las Vegas"></td>
+</tr>
+<tr>
+<td><b>Drone hunt</b><br>Orange drones that dodge. Shoot down as many as you can before the time is up. A quick row counts for more.</td>
+<td><b>Dogfight</b> and <b>Neon dogfight</b><br>Five waves of hornets that shoot back, over the mountains or over Las Vegas at midnight.</td>
+</tr>
+</table>
+
+1. Follow the mark at the edge of the screen until the target has a box around it.
+2. Put your gunsight on the **small circle ahead of the target**, not on the target itself.
+3. Fire with `Enter`, `Space`, the left mouse button, or A on the gamepad. Short bursts: the arc beside the gunsight shows how hot the lasers are.
+4. Is it turning away? Pull the throttle back to turn tighter.
+5. Red edges mean you are being hit. Turn hard: your shield mends when nobody hits you for a while.
+
+The Reaver carries its lasers in free flight too.
+
+## Replay and photo mode
+
+**Press `I`** to see the last 90 seconds again, in flight, after a landing or after a crash.
+
+![A landing in the replay](images/replay.jpg)
+
+- The **Director** chooses the cameras and slows down the best moments. Or choose a camera and a speed yourself, down to one eighth.
+- `Space` pauses, `←` and `→` wind, `H` hides the bar and `Esc` closes it. Your flight goes on where you left it.
+
+**Press `U`** to stop time and take a picture, in flight or during a replay.
+
+![Photo mode](images/photo-mode.jpg)
+
+- `W` `A` `S` `D` and `Q` `E` move the camera, the right mouse button turns it, and the wheel zooms.
+- Change the tilt, background blur, brightness, colours, time of day and weather.
+- `Space` takes the picture. It is saved in **Pictures\Flight Sim**.
+
+## Traffic and surprises
+
+<table>
+<tr>
+<td width="50%"><img src="images/traffic-air.jpg" alt="Beside an airliner"></td>
+<td width="50%"><img src="images/traffic-road.jpg" alt="Traffic on the interstate"></td>
+</tr>
+<tr>
+<td><b>Air traffic.</b> Airliners high up, arrivals and departures at large airports, small planes around airfields and helicopters over cities. They are on your radar and on the map. Fly alongside, but not into them.</td>
+<td><b>Life on the ground.</b> The real highways and railways of the country with cars, trucks and freight trains, town streets, and boats on the water. At night they have their lights on.</td>
+</tr>
+<tr>
+<td><img src="images/balloons.jpg" alt="A hot air balloon"></td>
+<td><img src="images/formation.jpg" alt="In formation with the display team"></td>
+</tr>
+</table>
+
+**Surprises** come by themselves in free flight: balloons in the early morning, smoke of a wildfire on the horizon, or three display aircraft with a free place behind their leader. Keep to that place for a while and see what they do. And if you fly over Nevada at night, keep your eyes open.
+
+Each of the three has a switch under **Settings → Gameplay**.
 
 ## Landmarks
 
@@ -335,6 +411,9 @@ Every key can be changed under **Controls** in the main menu.
 | Map | `M` | View |
 | Terrain scan | `N` | |
 | Smoke, Jitterbug only | `O` | |
+| Lasers, Reaver only | `Enter` or left mouse button | A, in the air |
+| Instant replay | `I` | |
+| Photo mode | `U` | |
 | Pause | `Esc` or `P` | Menu |
 
 <details>
@@ -463,6 +542,6 @@ Windows **Settings → Apps → Flight Sim → Uninstall**. This removes the dow
 
 ## Credits
 
-Map services and data available from the U.S. Geological Survey, National Geospatial Program. Land cover: National Land Cover Database 2021, MRLC / USGS. Airports: [OurAirports](https://ourairports.com). Made with Unity.
+Map services and data available from the U.S. Geological Survey, National Geospatial Program. Land cover: National Land Cover Database 2021, MRLC / USGS. Airports: [OurAirports](https://ourairports.com). Highways and railways: U.S. Census Bureau, TIGER/Line 2023. Made with Unity.
 
 The aircraft are original designs. This is a game: do not use its map, airport data or procedures for real navigation.
