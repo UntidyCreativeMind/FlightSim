@@ -8,18 +8,16 @@
 
 ### [⬇️ Download the game for Windows](https://github.com/UntidyCreativeMind/FlightSim/releases/latest)
 
-Pick **FlightSim-1.4.0-Setup.exe** (757 MB) and ignore the other files.
+Pick **FlightSim-1.1.0-Setup.exe** (757 MB) and ignore the other files.
 
 </div>
 
 > [!NOTE]
-> **New in 1.4:** a world full of traffic, arcade stunts and dogfights, instant replay and photo mode. [See what is new](#new-in-14).
->
-> **Playing 1.1 or newer?** Press **Update available** in the main menu. **Playing 1.0?** Run the 1.4 installer once, with the same folder. Your map, settings and scores stay.
+> **New in 1.1:** nine aircraft, a world full of traffic, famous landmarks, dogfights, instant replay, and a sound of its own for every craft. [See what is new](#new-in-11).
 
 ## Contents
 
-- [New in 1.4](#new-in-14)
+- [New in 1.1](#new-in-11)
 - [Install](#install)
 - [Updates](#updates)
 - [Your first flight](#your-first-flight)
@@ -39,15 +37,17 @@ Pick **FlightSim-1.4.0-Setup.exe** (757 MB) and ignore the other files.
 - [Settings and performance](#settings-and-performance)
 - [Problems and questions](#problems-and-questions)
 
-## New in 1.4
+## New in 1.1
 
 ![A dogfight in the Reaver](images/dogfight.jpg)
 
-- **A living world:** airliners with contrails, small planes and helicopters, real highways and railways with cars and trains on them, and boats. [Traffic and surprises](#traffic-and-surprises)
-- **Surprises:** hot air balloons, a display team that keeps a place for you, wildfires, and something odd over Nevada at night
+- **Six more aircraft:** a bush plane, an aerobatic plane, a helicopter, and three science-fiction craft that hover and fly. [Aircraft](#aircraft)
+- **New sound:** every craft has a voice of its own, inside and outside. It follows the engine, the wind and your speed, changes as you fly past the camera, and ends in a sonic boom if you are fast enough
+- **A living world:** airliners with contrails, small planes and helicopters, real highways and railways with cars and trains on them, boats, and a few surprises. [Traffic and surprises](#traffic-and-surprises)
+- **37 famous landmarks** at their true places, from the Statue of Liberty to the Golden Gate Bridge. [Landmarks](#landmarks)
 - **Arcade:** stunts at the landmarks, a drone hunt, and dogfights with the lasers of the Reaver. [Arcade](#arcade)
-- **Instant replay** of the last 90 seconds with a director and slow motion: press `I`. [Replay](#replay-and-photo-mode)
-- **Photo mode** with a free camera, background blur and any time of day: press `U`
+- **Instant replay** (`I`) with a director and slow motion, and a **photo mode** (`U`) with a free camera. [Replay and photo mode](#replay-and-photo-mode)
+- **A display of its own** for every aircraft, terrain scan, and glowing frames that lead you to the runway. [Reading the display](#reading-the-display)
 
 ## Install
 
@@ -73,7 +73,7 @@ When there is a newer version, **Update available** appears in the main menu. Pr
 - You can keep playing during the download. When it is ready, press **Restart to update**, and the game finishes the update and starts again.
 - Your map, settings and scores stay.
 
-The game looks for updates when it starts. To turn that off, or to look at once, open **Settings → Gameplay**. Version 1.0 has no update button, so run the newest installer once.
+The game looks for updates when it starts. To turn that off, or to look at once, open **Settings → Gameplay**.
 
 ## Your first flight
 
